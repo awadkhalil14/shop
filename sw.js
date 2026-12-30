@@ -1,11 +1,12 @@
 /* برنامج المحل — service worker (offline) */
-var CACHE = 'shop-1.5.0';
+var CACHE = 'shop-1.5.1';
 
 var PRECACHE = [
   './',
   'index.html',
   'manifest.json',
   'app.css',
+  'native-web.js',
   'biz.js',
   'boot.js',
   'buys.js',
